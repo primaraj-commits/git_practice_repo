@@ -1,1 +1,2 @@
 This is my first Git test file.
+hi this is my second line for commit
